@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header></header>
+
+    <main>
+      <!--Unordered List -->
+      <ul>
+        <li>Apple</li>
+        <!--Nested Unordered List -->
+        <ul>
+          <li>Color: Red</li>
+          <li>Season: Winter</li>
+        </ul>
+
+        <li>Banana</li>
+        <!--Nested Unordered List -->
+        <ul>
+          <li>Color: Yellow</li>
+          <li>Season: Summer</li>
+        </ul>
+
+        <li>Orange</li>
+        <!--Nested Unordered List -->
+        <ul>
+          <li>Color: Orange</li>
+          <li>Season: Winter</li>
+        </ul>
+      </ul>
+
+      <!--Ordered List -->
+      <ol>
+        <li>First Item</li>
+        <!--nested ordered list -->
+        <ol>
+          <li>Color: Orange</li>
+          <li>Season: Winter</li>
+        </ol>
+        <li>Second Item</li>
+        <li>Third Item</li>
+      </ol>
+
+      <!--Caption in Table-->
+      <!--Table in HTML-->
+      <table>
+        <!--<thead> is used to wrap header content in a table -->
+        <thead>
+          <caption>
+            Student Information
+          </caption>
+          <tr>
+            <th>Name</th>
+            <th>Roll</th>
+          </tr>
+        </thead>
+
+        <!--<tbody> is used to wrap the body content in a table -->
+        <tbody>
+          <tr>
+            <td>Kingshuk</td>
+            <td>01</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <!--<thead> is used to wrap header content in a table -->
+        <thead>
+          <caption>
+            Student Information
+          </caption>
+          <tr>
+            <!--colspan is used for merging cells horizontally -->
+            <th colspan="2">Name</th>
+            <th>Roll</th>
+          </tr>
+        </thead>
+
+        <!--<tbody> is used to wrap the body content in a table -->
+        <tbody>
+          <tr>
+            <td>Kingshuk</td>
+            <td>01</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!--action attribute-->
+      <form action="/action.php">
+        <!--input-->
+        <input type="Name" placeholder="Enter Your name" />
+        <input type="Password" placeholder="Enter Your password" />
+        <br />
+        <!--label-->
+        <label for="101">
+          <!--radio button-->
+          <input type="radio" value="class X" name="class" id="id1" /> class X
+        </label>
+        <br />
+
+        <label for="102">
+          <input type="radio" value="class XI" name="class" id="id2" /> class XI
+        </label>
+
+        <label for="103">
+          <!--radio button-->
+          <input type="checkbox" value="class X" name="class" id="id3" /> class
+          X
+        </label>
+        <br />
+
+        <label for="104">
+          <input type="checkbox" value="class XI" name="class" id="id4" /> class
+          XI
+        </label>
+
+        <br />
+
+        <select name="city">
+          <option value="Delhi">Delhi</option>
+          <option value="Mumbai">Mumbai</option>
+          <option value="Kolkata">Kolkata</option>
+        </select>
+
+        <textarea
+          name="Feedback"
+          id="101"
+          placeholder="Enter your feedback here"
+          rows="5"
+        >
+          Feedback
+        </textarea>
+        <input type="submit" value="Submit" />
+      </form>
+
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/tkan8iR5jEE?si=xDSPPwAXnM-SKHRg"
+        title="YouTube video player"
+        frameborder="0"
+        allow="
+          accelerometer;
+          autoplay;
+          clipboard-write;
+          encrypted-media;
+          gyroscope;
+          picture-in-picture;
+          web-share;
+        "
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+
+      <<!--video tag-->
+      <video height="100" src="/myVid.mp4" controls loop autoplay>
+        My Video
+      </video>
+    </main>
+
+    <footer></footer>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+/* Color property
+h3{
+  color: Brown;
+}
+
+p{
+  color: Green;
+}
+
+button{
+  color: Red;
+  background-color: Yellow;
+}
+
+/*Background color of the body is set to LightGray
+body{
+  background-color: #c5d9ec;
+}
+
+/*RGB color system
+header{
+  background-color: rgb(236, 123, 123);
+}
+
+/*Hexadecimal color system
+footer{
+  background-color: #0080ff;
+} */
+
+/* Universal selector
+*{
+  color: white;
+} */
+
+/* element selector */
+/* h1{
+  background-color: black;
+} */
+
+/*ID selector*/
+#heading1{
+  background-color: red;
+}
+#heading2{
+  background-color: blue;
+}
+
+/*Class selector*/
+.myClass{
+  background-color: green;
+}
+
+/* text property */
+.para{
+  text-align: right;
+  
+}
+/*font weight*/
+#h5{
+  font-weight: 100;
+}
+
+
+#h6{
+  font-weight: 600;
+}
+
+a{
+  text-decoration: none;
+}

@@ -1,0 +1,21 @@
+/* Q1: Create a simple div with an id "box".
+      Add some text inside the div.
+      Set its background color to blue. */
+#box{
+    background-color: blue;
+}
+
+/*Q2: Create 3 headings with h1, h2, and h3 tags.
+  Give them all a class "heading" & set color of the "heading" class to red.*/
+.heading{
+    color: red;
+}
+
+/* Q3: create a button & set its background color to:
+      1. green using css stylesheet
+      2. blue using <style> tag.
+      3. red using inline styles. */
+.green-button{
+    color: white;
+    background-color: green;
+}
